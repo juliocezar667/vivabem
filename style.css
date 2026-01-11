@@ -1,0 +1,92 @@
+*  {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header p {
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+main {
+    max-width: 600px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+#formulario h2,
+#resultado h2 {
+    margin-bottom: 15px;
+    color: #2e7d32;
+}
+
+form label {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+form input {
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+ form input:focus {
+    outline: none;
+    border-color: #2e7d32;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #256428;
+}
+
+#resultado {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+#total {
+    font-size: 1.2rem;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #777;
+    margin: 20px 0;
+}

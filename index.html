@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width,
+        initial-scale=1.0">
+        <title>VivaBem | Calculadora de custo de vida</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <h1>VivaBem</h1>
+            <p>Calculadora de custo de vida</p>
+        </header>
+        <main>
+            <section id="formulario">
+                <h2>Informe seus gastos mensais</h2>
+
+                <form id="custoVidaForm">
+
+                <label>
+                    Renda:
+                    <input type="number"
+                    id="renda" placeholder="R$ 0,00" min="0">
+                </label>
+                <label>
+                    Moradia (Aluguel / Casa):
+                    <input type="number"
+                    id="moradia" placeholder="R$ 0,00"
+                    min="0">
+                </label>
+
+                <label>
+                    Alimentação:
+                    <input type="number"
+                    id="alimentacao" placeholder="R$ 0,00"
+                    min="0">
+                </label>
+
+                <label>
+                    Transporte:
+                    <input type="number"
+                    id="transporte" placeholder="R$ 0,00">
+                </label>
+
+                <label>
+                    Energia / Água:
+                    <input type="number"
+                    id="energia" placeholder="R$ 0,00">
+                </label>
+
+                <label>
+                    Internet / Celular:
+                    <input type="number"
+                    id="internet" placeholder="R$ 0,00">
+                </label>
+
+                <label>
+                    Outros gastos:
+                    <input type="number"
+                    id="outros" placeholder="R$ 0,00">
+                </label>
+
+                <button type="button"
+                id="calcular">
+            
+            Calcular custo de vida
+        </button>
+
+        </form>
+     </section>
+
+     <section id="resultado">
+        <h2>Resultado</h2>
+        <p id="mensagem"></p>
+        <p>Total mensal: <strong id="total">R$ 0,00</strong></p>
+     </section>
+
+        </main>
+
+        <footer>
+            <p>Projeto social VivaBem © 2026</p>
+            <p>Desenvolvido por Júlio Cézar</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
